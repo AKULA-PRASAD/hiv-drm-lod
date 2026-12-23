@@ -1,0 +1,6 @@
+bench/
+results/
+work/
+.nextflow*
+.git/
+**/__pycache__/

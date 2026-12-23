@@ -1,0 +1,21 @@
+nextflow_process {
+    name "Test CODON_VARIANTS"
+    script "modules/codon_variants.nf"
+    process "CODON_VARIANTS"
+
+    test("calls the planted amino acid at the planted frequency") {
+        when {
+            process {
+                """
+                input[0] = tuple('tiny', file("\${projectDir}/tests/data/tiny.bam"),
+                                         file("\${projectDir}/tests/data/tiny.bam.bai"))
+                """
+            }
+        }
+        then {
+            assert process.success
+            // snapshot the whole table: any change to the caller must be deliberate
+            assert snapshot(process.out.table).match()
+        }
+    }
+}

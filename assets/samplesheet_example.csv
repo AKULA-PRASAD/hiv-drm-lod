@@ -1,0 +1,4 @@
+sample,fastq_1,fastq_2
+mix0200_r1,data/mix0200_r1_1.fastq.gz,data/mix0200_r1_2.fastq.gz
+mix0050_r1,data/mix0050_r1_1.fastq.gz,data/mix0050_r1_2.fastq.gz
+mix0000_r1,data/mix0000_r1_1.fastq.gz,data/mix0000_r1_2.fastq.gz

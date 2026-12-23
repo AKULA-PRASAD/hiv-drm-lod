@@ -1,0 +1,17 @@
+# DRMs planted in the mutant reference. Every mut_codon is ONE substitution from
+# the HXB2 wild-type codon at that position (verified: docs/PROVENANCE.md).
+# T215Y is deliberately absent: TAC is two substitutions from HXB2's ACC, which
+# is why T215Y arises clinically through intermediate revertants rather than
+# directly. Planting it would not represent a single mutational step.
+# PR46I and RT67N appear on the HIVdb APOBEC list; PR46I is included so the
+# APOBEC QC gate has a real case to flag.
+region	codon	wt_aa	mut_aa	wt_codon	mut_codon	drug_class
+PR	46	M	I	ATG	ATA	PI
+PR	82	V	A	GTC	GCC	PI
+PR	90	L	M	TTG	ATG	PI
+RT	65	K	R	AAA	AGA	NRTI
+RT	103	K	N	AAA	AAC	NNRTI
+RT	181	Y	C	TAT	TGT	NNRTI
+RT	184	M	V	ATG	GTG	NRTI
+IN	148	Q	H	CAA	CAC	INSTI
+IN	155	N	H	AAT	CAT	INSTI

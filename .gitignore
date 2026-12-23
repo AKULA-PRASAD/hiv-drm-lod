@@ -1,0 +1,6 @@
+bench/
+results/variants/*.bam*
+results/variants/*.codons.csv
+work/
+.nextflow*
+**/__pycache__/
